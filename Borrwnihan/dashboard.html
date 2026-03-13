@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="styles.css">
+<title>Dashboard</title>
+</head>
+
+<body>
+
+<header class="topbar">
+<h2>BORRWNIHAN</h2>
+<button onclick="logout()">Logout</button>
+</header>
+
+<section class="equipment">
+
+<h3>List Equipment (Lenders)</h3>
+
+<input id="equipName" placeholder="Equipment Name">
+<input id="equipDesc" placeholder="Description">
+
+<button onclick="addEquipment()">Add Equipment</button>
+
+</section>
+
+
+<section>
+
+<h3>Available Equipment</h3>
+<div id="equipmentList"></div>
+
+</section>
+
+
+<section>
+
+<h3>Borrow Requests</h3>
+<div id="requestList"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

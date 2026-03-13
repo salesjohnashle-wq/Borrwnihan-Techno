@@ -1,0 +1,118 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f3f5f2;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#6f8f60;
+padding:15px 30px;
+color:white;
+}
+
+.logo{
+width:90px;
+}
+
+nav a{
+margin-left:20px;
+color:white;
+text-decoration:none;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+background:#8faa7c;
+color:white;
+body{
+font-family: Arial;
+margin:0;
+background:#f3f6f2;
+}
+
+header{
+text-align:center;
+padding:30px;
+background:#8fae7c;
+color:white;
+}
+
+.logo{
+width:150px;
+}
+
+.nav-btns button{
+margin:10px;
+padding:10px 20px;
+border:none;
+background:#4e6e4e;
+color:white;
+border-radius:5px;
+}
+
+.intro{
+text-align:center;
+padding:40px;
+}
+
+.form-container{
+width:90%;
+max-width:350px;
+margin:auto;
+margin-top:80px;
+padding:30px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+button{
+padding:10px 15px;
+background:#6c8c5c;
+border:none;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+padding:15px;
+background:#8fae7c;
+color:white;
+}
+
+section{
+padding:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.1);
+}
+
+@media (max-width:600px){
+
+.topbar{
+flex-direction:column;
+align-items:center;
+}
+
+}
